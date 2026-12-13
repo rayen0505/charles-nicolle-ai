@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local workshop images and notebook checkpoints
+/data/*
+.ipynb_checkpoints/
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Secrets and local settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Medical image files
+*.dcm
+
+# Large local AI models
+*.gguf
+*.safetensors

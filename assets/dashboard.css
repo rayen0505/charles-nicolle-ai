@@ -1,0 +1,242 @@
+:root {
+    --ink: #172d2c;
+    --muted: #526865;
+    --teal: #096d61;
+    --line: #d8e4e1;
+    --canvas: #f4f8f7;
+    --surface: #fff;
+    --sidebar-ink: #eaf5f1;
+    --sidebar-muted: #acc7c0;
+}
+
+[data-testid="stMain"] {
+    background: var(--canvas);
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 76rem;
+    padding: 4.65rem clamp(1.25rem, 4vw, 4.25rem) 3rem;
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(165deg, #112e2d 15%, #173a36 100%);
+    border-right: 1px solid #284742;
+}
+
+[data-testid="stSidebarContent"] {
+    padding-inline: 0.9rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: var(--sidebar-muted);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 1.15rem;
+    color: var(--sidebar-ink);
+}
+
+.brand img {
+    width: 3rem;
+    height: 3rem;
+    flex: none;
+    border-radius: 50%;
+}
+
+.brand strong {
+    display: block;
+    font-size: 1rem;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+}
+
+.brand span {
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--sidebar-muted);
+    font-size: 0.78rem;
+}
+
+.sidebar-label {
+    margin: 0;
+    color: var(--sidebar-muted);
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.st-key-section [role="radiogroup"] {
+    gap: 0.25rem;
+}
+
+.st-key-section [role="radiogroup"] > div {
+    width: 100%;
+}
+
+.st-key-section [data-testid="stRadioOption"] {
+    width: 100%;
+    min-height: 2.7rem;
+    margin: 0;
+    padding: 0.42rem 0.7rem;
+    border: 1px solid transparent;
+    border-radius: 0.55rem;
+    color: var(--sidebar-ink);
+}
+
+.st-key-section [data-testid="stRadioOption"]:hover {
+    background: #244843;
+}
+
+.st-key-section [data-testid="stRadioOption"]:has(input:checked) {
+    border-color: #4c8176;
+    background: #28534c;
+    color: #fff;
+    font-weight: 650;
+}
+
+.st-key-section [data-testid="stRadioOption"]:has(input:focus-visible) {
+    outline: 2px solid #8fe0cb;
+    outline-offset: 2px;
+}
+
+/* The checked row supplies the indicator for these navigation radios. */
+.st-key-section [data-testid="stRadioOption"] > div > div:first-child:not([data-testid]) {
+    display: none;
+}
+
+.st-key-sidebar_patient {
+    margin-top: 0.65rem;
+    padding-top: 1rem;
+    border-top: 1px solid #456663;
+}
+
+.st-key-sidebar_patient:empty {
+    display: none;
+}
+
+.st-key-page_intro {
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    padding-bottom: 1.3rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.st-key-page_intro h1 {
+    padding: 0;
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    font-weight: 680;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+}
+
+.st-key-page_intro [data-testid="stMarkdownContainer"] p {
+    max-width: 46rem;
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+    line-height: 1.55;
+}
+
+[data-testid="stForm"],
+.st-key-patient_summary,
+.st-key-workflow_setup {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
+}
+
+.st-key-patient_workspace [data-testid="stForm"],
+.st-key-patient_summary,
+.st-key-workflow_setup {
+    padding: clamp(1rem, 2.25vw, 1.65rem);
+    box-shadow: 0 2px 5px #173a3608;
+}
+
+.st-key-patient_workspace h3,
+.st-key-workflow_setup h3 {
+    margin: 0;
+    padding-block: 0;
+    font-size: 1.28rem;
+    letter-spacing: -0.025em;
+}
+
+.st-key-patient_workspace [data-testid="stCaptionContainer"] p {
+    color: var(--muted);
+}
+
+.st-key-patient_workspace [data-testid="stNumberInput"] {
+    max-width: 10rem;
+}
+
+.st-key-patient_workspace {
+    container-type: inline-size;
+}
+
+.patient-name {
+    margin: 0 0 0.8rem;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+    font-size: 1.25rem;
+    font-weight: 650;
+    line-height: 1.35;
+}
+
+.patient-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0;
+    padding: 0.85rem 1rem;
+    border-radius: 0.55rem;
+    background: var(--canvas);
+}
+
+.patient-details div + div {
+    padding-left: 1rem;
+    border-left: 1px solid var(--line);
+}
+
+.patient-details dt {
+    color: var(--muted);
+    font-size: 0.78rem;
+}
+
+.patient-details dd {
+    margin: 0.15rem 0 0;
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+.st-key-patient_summary [class*="st-key-delete_patient_"] button {
+    color: #962f32;
+}
+
+[data-testid="stText"],
+[data-testid="stText"] > div {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+[data-testid="stTextArea"] textarea { line-height: 1.6; }
+[data-testid="stImage"] img { border-radius: 0.6rem; }
+
+@container (max-width: 39rem) {
+    .st-key-patient_workspace [data-testid="stHorizontalBlock"] { flex-direction: column; }
+    .st-key-patient_workspace [data-testid="stColumn"] { width: 100%; flex: auto; }
+}
+
+@media (max-width: 760px) {
+    [data-testid="stMainBlockContainer"] { padding-inline: 1rem; }
+    .st-key-comparison_images [data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+    }
+    .st-key-comparison_images [data-testid="stColumn"] {
+        width: 100%;
+        flex: auto;
+    }
+}
